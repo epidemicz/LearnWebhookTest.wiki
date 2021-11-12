@@ -2,4 +2,4 @@ Welcome to the LearnWebhookTest wiki!
 
 Adding some text here! 
 
-Testing webhook 1 2
+Testing webhook without secret, should be rejected.
